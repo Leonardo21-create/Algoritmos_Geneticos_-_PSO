@@ -1,0 +1,6 @@
+.venv/
+venv/
+AGENT.mc
+AGENT.md
+.ipynb_checkpoints/
+__pycache__/
